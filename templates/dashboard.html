@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - Flask Auth App{% endblock %}
+
+{% block content %}
+<div class="dashboard">
+    <h2>Welcome to Dashboard!</h2>
+    
+    <div class="user-info">
+        <h3>Your Profile Information</h3>
+        <div class="info-card">
+            <p><strong>Username:</strong> {{ user.username }}</p>
+            <p><strong>Email:</strong> {{ user.email }}</p>
+            <p><strong>User ID:</strong> {{ user.id }}</p>
+        </div>
+    </div>
+    
+    <div class="features">
+        <h3>🔐 Password Hashing method</h3>
+        <ul>
+            <li>Store passwords securely (never plain text)</li>
+            <li>🔧 Libraries: werkzeug.security (Flask)</li>
+            <li>from werkzeug.security import generate_password_hash, check_password_hash</li>
+        </ul>
+    </div>
+</div>
+{% endblock %}
